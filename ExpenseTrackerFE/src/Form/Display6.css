@@ -1,0 +1,142 @@
+
+* {
+  box-sizing: border-box;
+}
+
+.expense-container {
+  padding: 25px;
+  max-width: 1100px;
+  margin: auto;
+  font-family: Arial, sans-serif;
+}
+
+/* LEFT AND RIGHT LAYOUT */
+.expense-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 25px;
+  margin-bottom: 25px;
+}
+
+/* EXPENSE FORM - LEFT */
+.expense-form {
+  width: 65%;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.expense-form h2 {
+  margin-top: 0;
+  color: #222;
+}
+
+.expense-form input {
+  width: 100%;
+  padding: 11px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+.expense-form input:focus {
+  border-color: #2563eb;
+}
+
+/* BUTTONS */
+button {
+  padding: 9px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background: #2563eb;
+  color: white;
+  margin: 5px;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+/* TOTAL EXPENSE - RIGHT */
+.total-box {
+  width: 35%;
+  background: #eff6ff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.total-box h2 {
+  margin: 8px 0;
+  color: #1d4ed8;
+}
+
+/* TABLE */
+.table-container {
+  overflow-x: auto;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.expense-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.expense-table th {
+  background: #1e293b;
+  color: white;
+  padding: 13px;
+}
+
+.expense-table td {
+  padding: 12px;
+  border-bottom: 1px solid #eee;
+}
+
+.expense-table tr:hover {
+  background: #f8fafc;
+}
+
+/* EDIT AND DELETE */
+.edit-btn {
+  background: #16a34a;
+}
+
+.delete-btn {
+  background: #dc2626;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 600px) {
+
+  .expense-container {
+    padding: 12px;
+  }
+
+  .expense-top {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .expense-form {
+    width: 100%;
+  }
+
+  .total-box {
+    width: 100%;
+    min-height: 130px;
+  }
+
+}
